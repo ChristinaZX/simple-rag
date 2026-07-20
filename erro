@@ -1,0 +1,119 @@
+(vibe) PS C:\Users\CH\Desktop\学习笔记记录\vibe测试\simple-rag>  python ingest.py ./docs
+集合 rag_docs 创建成功
+共切分为 153 个chunk
+D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. Th(vibe) PS C:\Users\CH\Desktop\学习笔记记录\vibe测试> cd simple-rag
+(vibe) PS C:\Users\CH\Desktop\学习笔记记录\vibe测试\simple-rag>  python ingest.py ./docs
+集合 rag_docs 创建成功
+共切分为 153 个chunk
+D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+2026-04-14 20:25:27,115 - DEBUG - Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\CH\AppData\Local\Temp\jieba.cache
+2026-04-14 20:25:27,116 - DEBUG - Loading model from cache C:\Users\CH\AppData\Local\Temp\jieba.cache
+Loading model cost 0.382 seconds.
+e pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+2026-04-14 20:25:27,115 - DEBUG - Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\CH\AppData\Local\Temp\jieba.cache
+2026-04-14 20:25:27,116 - DEBUG - Loading model from cache C:\Users\CH\AppData\Local\Temp\jieba.cache
+Loading model cost 0.382 seconds.
+2026-04-14 20:25:27,498 - DEBUG - Loading model cost 0.382 seconds.
+Prefix dict has been built successfully.
+2026-04-14 20:25:27,116 - DEBUG - Loading model from cache C:\Users\CH\AppData\Local\Temp\jieba.cache
+Loading model cost 0.382 seconds.
+2026-04-14 20:25:27,498 - DEBUG - Loading model cost 0.382 seconds.
+Prefix dict has been built successfully.
+2026-04-14 20:25:27,498 - DEBUG - Prefix dict has been built successfully.
+2026-04-14 20:25:27,498 - DEBUG - Loading model cost 0.382 seconds.
+Prefix dict has been built successfully.
+2026-04-14 20:25:27,498 - DEBUG - Prefix dict has been built successfully.
+2026-04-14 20:25:27,498 - DEBUG - Prefix dict has been built successfully.
+Generating embeddings:   0%|                                                                                                                                     | 0/153 [00:00<?, ?it/s]2026-04-14 20:25:33,428 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:   7%|████████                                                                                                                    | 10/153 [00:08<01:57,  1.22it/s]2026-04-14 20:25:37,138 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  13%|████████████████▏                                                                                                           | 20/153 [00:11<01:07,  1.97it/s]2Generating embeddings:   0%|                                                                                                                                     | 0/153 [00:00<?, ?it/s]2026-04-14 20:25:33,428 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:   7%|████████                                                                                                                    | 10/153 [00:08<01:57,  1.22it/s]2026-04-14 20:25:37,138 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  13%|████████████████▏                                                                                                           | 20/153 [00:11<01:07,  1.97it/s]2Generating embeddings:   7%|████████                                                                                                                    | 10/153 [00:08<01:57,  1.22it/s]2026-04-14 20:25:37,138 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  13%|████████████████▏                                                                                                           | 20/153 [00:11<01:07,  1.97it/s]2026-04-14 20:25:40,807 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  20%|████████████████████████▎                                                                                                   | 30/153 [00:15<00:56,  2.19it/s]2026-04-14 20:25:44,546 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  26%|████████████████████████████████▍                                                                                           | 40/153 [00:20<00:53,  2.10it/s]2026-04-14 20:25:50,346 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  33%|████████████████████████████████████████▌                                                                                   | 50/153 [00:25<00:52,  1.96it/s]2026-04-14 20:25:56,180 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  39%|████████████████████████████████████████████████▋                                                                           | 60/153 [00:29<00:42,  2.18it/s]2026-04-14 20:25:59,675 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  46%|████████████████████████████████████████████████████████▋                                                                   | 70/153 [00:33<00:35,  2.32it/s]2026-04-14 20:26:02,242 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  52%|████████████████████████████████████████████████████████████████▊                                                           | 80/153 [00:35<00:27,  2.63it/s]2026-04-14 20:26:04,893 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  59%|████████████████████████████████████████████████████████████████████████▉                                                   | 90/153 [00:37<00:20,  3.08it/s]2026-04-14 20:26:06,797 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  65%|████████████████████████████████████████████████████████████████████████████████▍                                          | 100/153 [00:39<00:14,  3.60it/s]2026-04-14 20:26:08,777 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  72%|████████████████████████████████████████████████████████████████████████████████████████▍                                  | 110/153 [00:42<00:11,  3.76it/s]2026-04-14 20:26:11,287 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  78%|████████████████████████████████████████████████████████████████████████████████████████████████▍                          | 120/153 [00:44<00:08,  4.03it/s]2026-04-14 20:26:12,857 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  85%|████████████████████████████████████████████████████████████████████████████████████████████████████████▌                  | 130/153 [00:46<00:05,  4.14it/s]2026-04-14 20:26:15,255 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  92%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌          | 140/153 [00:48<00:02,  4.55it/s]2026-04-14 20:26:16,881 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings:  98%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌  | 150/153 [00:49<00:00,  4.93it/s]2026-04-14 20:26:18,057 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings "HTTP/1.1 200 OK"
+Generating embeddings: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 153/153 [00:50<00:00,  3.03it/s]
+2026-04-14 20:26:18,247 [ERROR][_log_rpc_error]: RPC error: [insert_rows], <ParamError: (code=1, message=invalid input for sparse float vector: expect 1 row)>, <elapsed:0.0ms>
+Traceback:
+Traceback (most recent call last):
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 404, in handler
+    return func(*args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 451, in handler
+    return func(self, *args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 342, in handler
+    raise e from e
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 305, in handler
+    return func(*args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 118, in handler
+    return func(self, collection_name, *args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\grpc_handler.py", line 773, in insert_rows
+    request = self._prepare_row_insert_request(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\grpc_handler.py", line 811, in _prepare_row_insert_request
+    return Prepare.row_insert_param(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\prepare.py", line 1119, in row_insert_param
+    return cls._parse_row_request(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\prepare.py", line 827, in _parse_row_request
+    entity_helper.pack_field_value_to_field_data(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\entity_helper.py", line 587, in pack_field_value_to_field_data
+    raise ParamError(message="invalid input for sparse float vector: expect 1 row")
+pymilvus.exceptions.ParamError: <ParamError: (code=1, message=invalid input for sparse float vector: expect 1 row)>
+ (decorators.py:358)
+Traceback (most recent call last):
+  File "C:\Users\CH\Desktop\学习笔记记录\vibe测试\simple-rag\ingest.py", line 129, in <module>
+    ingest(pdf_dir)
+  File "C:\Users\CH\Desktop\学习笔记记录\vibe测试\simple-rag\ingest.py", line 117, in ingest
+    VectorStoreIndex(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\core\indices\vector_store\base.py", line 75, in __init__
+    super().__init__(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\core\indices\base.py", line 79, in __init__
+    index_struct = self.build_index_from_nodes(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\core\indices\vector_store\base.py", line 309, in build_index_from_nodes
+    return self._build_index_from_nodes(content_nodes, **insert_kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\core\indices\vector_store\base.py", line 278, in _build_index_from_nodes
+    self._add_nodes_to_index(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\core\indices\vector_store\base.py", line 232, in _add_nodes_to_index
+    new_ids = self._vector_store.add(nodes_batch, **insert_kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\llama_index\vector_stores\milvus\base.py", line 490, in add
+    executor_wrapper(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\milvus_client\milvus_client.py", line 255, in insert
+    res = conn.insert_rows(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 407, in handler
+    raise e from e
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 404, in handler
+    return func(*args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 451, in handler
+    return func(self, *args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 342, in handler
+    raise e from e
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 305, in handler
+    return func(*args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\decorators.py", line 118, in handler
+    return func(self, collection_name, *args, **kwargs)
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\grpc_handler.py", line 773, in insert_rows
+    request = self._prepare_row_insert_request(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\grpc_handler.py", line 811, in _prepare_row_insert_request
+    return Prepare.row_insert_param(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\prepare.py", line 1119, in row_insert_param
+    return cls._parse_row_request(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\prepare.py", line 827, in _parse_row_request
+    entity_helper.pack_field_value_to_field_data(
+  File "D:\Anaconda\Anaconda3\envs\vibe\lib\site-packages\pymilvus\client\entity_helper.py", line 587, in pack_field_value_to_field_data
+    raise ParamError(message="invalid input for sparse float vector: expect 1 row")
+pymilvus.exceptions.ParamError: <ParamError: (code=1, message=invalid input for sparse float vector: expect 1 row)>
