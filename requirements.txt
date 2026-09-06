@@ -2,7 +2,12 @@ llama-index-core
 llama-index-vector-stores-milvus
 llama-index-readers-file
 llama-index-llms-openai
+llama-index-llms-openai-like
 llama-index-embeddings-openai
 pymilvus[model]
 python-dotenv
 pypdf
+PyMuPDF
+fastapi
+uvicorn[standard]
+jieba
